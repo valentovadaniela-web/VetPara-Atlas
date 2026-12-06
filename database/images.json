@@ -4596,6 +4596,46 @@
     "dateAdded": "2026-11-04T20:20:11.622Z"
   },
   {
+    "parasiteId": "haematopinus_apri_adult",
+    "url": "/public/images/parasites/haematopinus_apri_adult/haematopinus_apri_adult_01.webp",
+    "alt": "",
+    "caption": "",
+    "credit": "",
+    "dateAdded": "2026-12-06T14:16:22.394Z"
+  },
+  {
+    "parasiteId": "haematopinus_apri_adult",
+    "url": "/public/images/parasites/haematopinus_apri_adult/haematopinus_apri_adult_02.webp",
+    "alt": "",
+    "caption": "",
+    "credit": "",
+    "dateAdded": "2026-12-06T14:16:22.394Z"
+  },
+  {
+    "parasiteId": "haematopinus_apri_adult",
+    "url": "/public/images/parasites/haematopinus_apri_adult/haematopinus_apri_adult_03.webp",
+    "alt": "",
+    "caption": "",
+    "credit": "",
+    "dateAdded": "2026-12-06T14:16:22.394Z"
+  },
+  {
+    "parasiteId": "haematopinus_apri_adult",
+    "url": "/public/images/parasites/haematopinus_apri_adult/haematopinus_apri_adult_04.webp",
+    "alt": "",
+    "caption": "",
+    "credit": "",
+    "dateAdded": "2026-12-06T14:16:22.394Z"
+  },
+  {
+    "parasiteId": "haematopinus_apri_adult",
+    "url": "/public/images/parasites/haematopinus_apri_adult/haematopinus_apri_adult_05.webp",
+    "alt": "",
+    "caption": "",
+    "credit": "",
+    "dateAdded": "2026-12-06T14:16:22.394Z"
+  },
+  {
     "parasiteId": "haematopinus_asini_adult",
     "url": "/public/images/parasites/haematopinus_asini_adult/haematopinus_asini_adult_01.webp",
     "alt": "",
@@ -4635,6 +4675,22 @@
     "credit": "",
     "dateAdded": "2026-08-29T13:19:20.209Z",
     "isPrimary": true
+  },
+  {
+    "parasiteId": "haematopinus_suis_adult",
+    "url": "/public/images/parasites/haematopinus_suis_adult/haematopinus_suis_adult_01.webp",
+    "alt": "",
+    "caption": "",
+    "credit": "",
+    "dateAdded": "2026-12-06T14:07:40.533Z"
+  },
+  {
+    "parasiteId": "haematopinus_suis_adult",
+    "url": "/public/images/parasites/haematopinus_suis_adult/haematopinus_suis_adult_02.webp",
+    "alt": "",
+    "caption": "",
+    "credit": "",
+    "dateAdded": "2026-12-06T14:07:40.533Z"
   },
   {
     "parasiteId": "hammondia_hammondi_oocyst",

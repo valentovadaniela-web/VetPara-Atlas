@@ -13058,6 +13058,7 @@
     "notes": "Koprologická diagnostika žalúdočnej habronemózy má extrémne nízku senzitivitu (často pod 10 %), pretože vajíčka sú malé, krehké a vylučujú sa nepravidelne.\nDiferenciálna zámena v dermatológii: Kožná habronemóza („letné rany“) sa klinicky takmer na nerozoznanie podobá konskému sarkoidu (nádorové ochorenie kože), skvamocelulárnemu karcinómu (najmä na očných viečkach a penise) alebo pytióze (Pythium insidiosum). Typickým vodítkom pre habronemózu je sezónnosť (výskyt v teplých mesiacoch počas aktivity múch) a prítomnosť drobných žltkastých kalcifikovaných zrniečok (veľkosti zrnka ryže) v granulačnom tkanive."
   },
   {
+    "id": "haemaphysalis_concinna_adult",
     "latinName": "Haemaphysalis concinna",
     "synonyms": [],
     "slovakName": "",
@@ -13071,23 +13072,24 @@
       "species": "Haemaphysalis concinna"
     },
     "hostGroups": [
-      "ZOO prežúvavce",
       "Domáce prežúvavce",
-      "Voľne žijúce prežúvavce",
-      "Zajace",
       "králiky",
       "Mäsožravce",
       "Nepárnokopytníky",
-      "Vtáky"
+      "Voľne žijúce prežúvavce",
+      "Vtáky",
+      "Zajace",
+      "ZOO prežúvavce"
     ],
     "hosts": [],
     "hostNotes": {},
     "sample": "Koža",
     "stage": "Dospelý jedinec",
     "group": "Arachnida",
+    "methods": [],
     "micrometry": {
       "lengthMin": 2500,
-      "lengthMax": 3500,
+      "lengthMax": 4000,
       "widthMin": 1500,
       "widthMax": 2500,
       "unit": "µm"
@@ -13098,25 +13100,85 @@
       "shell": "Tvrdý chitínový štít"
     },
     "diagnosticSigns": [
-      "Tvrdý kliešť bez ornamentácie",
-      "2. článok palpov výrazne vyčnieva do strán ('uhlovité' palpy)."
+      "Oči a ornamentácia: Úplná **absencia očí** a **absencia smaltovej kresby (ornamentácie)** na štítku (scutum).",
+      "2. článok palpov výrazne vyčnieva do strán",
+      "Gnathosoma (hlavička): Krátka; basis capituli je obdĺžnikového tvaru, so slabo vyvinutými zadnými rohmi (cornua).",
+      "Palpy (hmatadlá): Druhý článok pálp je laterálne (do strán) výrazne rozšírený a prečnieva cez okraj bázy hlavičky, čím dodáva hlavičke charakteristický trojuholníkový vzhľad. U samcov sú palpy na konci charakteristicky kliešťovito zahnuté dovnútra (z toho druhový názov concinna – úhľadný/súmerný).",
+      "Scutum a festóny: Scutum je jednofarebne červenohnedé až tmavohnedé, oválne (u samice pokrýva prednú polovicu tela, u samca celé telo). Zadný okraj tela nesie **11 výrazných obdĺžnikových zárezov – festónov**.",
+      "Koxy (panvičky) a tŕne: Na I. koxe je prítomný len krátky, tupý vnútorný tŕň (na rozdiel od H. punctata, kde je tŕň dlhý). Trochanter I má výrazný dozadu smerujúci tŕň.",
+      "Análna ryha: Obchádza análny otvor zozadu (typ Metastriata)."
     ],
     "differentialDiagnosis": [
-      "Od podobných lariev príbuzných taxónov podľa veľkosti",
-      "pomeru dĺžky k šírke",
-      "stavby predného a zadného konca a charakteru pažeráka; v rámci rodu Haemaphysalis môže byť potrebná molekulová identifikácia."
+      "_Ixodes ricinus_:  má dlhé, štíhle palpy (typ Longirostrata), nemá festóny na zadnom okraji tela, I. koxa nesie dlhý a ostrý vnútorný tŕň a análna ryha obchádza análny otvor spredu (typ Prostriata). _H. concinna_ má krátke trojuholníkové palpy, 11 festónov a análnu ryhu zozadu.",
+      "Rod Dermacentor: Zástupcovia rodu Dermacentor majú na scute výraznú bielostriebornú smaltovú kresbu (ornamentáciu), majú vyvinuté oči na okrajoch štítku a masívne štvorcové palpy bez bočného trojuholníkového výbežku. H. concinna je bez očí a bez bielej kresby."
     ],
-    "lifeCycle": "",
-    "pathology": "",
-    "zoonosis": false,
-    "notes": "Lužné lesy",
-    "id": "haemaphysalis_concinna_adult",
-    "images": []
+    "lifeCycle": "Ide o trojhostiteľský vývinový cyklus, ktorý v podmienkach strednej Európy trvá zvyčajne 2 až 3 roky. Nasatá oplodnená samica odpadáva z definitívneho hostiteľa do opadanky, kde nakladie 1 000 až 3 000 vajíčok a hynie. Z vajíčok sa liahnu šesťnohé larvy, ktoré striehnu na nízkej vegetácii, prisajú sa na prvého hostiteľa (drobné hlodavce, vtáky), po niekoľkých dňoch cicania odpadnú a v pôde zvliekajú na osemnohú nymfu. Nymfa napáda druhého hostiteľa (väčšie hlodavce, zajace, vtáky), po nasatí odpadá a zvlieka na dospelého jedinca (samca alebo samicu). Dospelce aktívne vyhľadávajú tretieho, veľkého hostiteľa (raticová zver, dobytok, pes), kde dochádza ku kopulácii a finálnemu nasatiu samice.",
+    "pathology": "Priame patogénne pôsobenie spočíva v mechanickom poškodení kože hypostómom a v dráždivom účinku slín, čo vyvoláva lokálnu zápalovú reakciu (erytém, edém, pruritus, tvorbu uzlíkov – kliešťových granulómov) a pri masívnej invázii u mláďat alebo drobných zvierat môže viesť k anémii a celkovému chradnutiu. Závažnejší je však jeho vektorový význam – na mieste prisatia dochádza k inokulácii nebezpečných patogénov (baktérie, vírusy, prvoky) do krvného obehu a lymfatického systému hostiteľa. Klinické príznaky a orgánové zmeny (horúčka, lymfadenopatia, ikterus, neurologické poruchy, splenomegália) potom zodpovedajú konkrétnemu prenesenému ochoreniu (napr. babezióza, anaplazmóza, tularémia, kliešťová encefalitída).",
+    "zoonosis": true,
+    "images": [],
+    "references": [],
+    "notes": "_Haemaphysalis concinna_ je potvrdeným prenášačom vírusu kliešťovej encefalitídy (TBEV), pôvodcu tularémie (Francisella tularensis), rickettsií (Rickettsia helvetica, R. heilongjiangensis), baktérií Anaplasma phagocytophilum, Coxiella burnetii (Q-horúčka) a piroplaziem (Babesia spp., Theileria spp.).\nKliešťová paralýza: Sliny samíc niektorých populácií tohto druhu obsahujú neurotoxíny, ktoré môžu pri dlhšom prisatí (najmä v blízkosti chrbtice a hlavy u menších zvierat) vyvolať ascendentnú motorickú paralýzu, ktorá po odstránení kliešťa rýchlo ustupuje.\nReliktný charakter a klimatická zmena: V Európe má ostrovčekovité (reliktné) rozšírenie viazané na zachovalé lužné biotopy, avšak v dôsledku otepľovania klímy sa na Slovensku zaznamenáva jeho postupné šírenie do vyšších polôh a nárast početnosti v prímestských rekreačných zónach (napr. lužné lesy v okolí Dunaja a Moravy)."
   },
   {
+    "id": "haematopinus_apri_adult",
+    "latinName": "Haematopinus apri",
+    "synonyms": [],
+    "slovakName": "Voš diviačia",
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Psocodea",
+      "family": "Haematopinidae",
+      "genus": "Haematopinus",
+      "species": "Haematopinus apri"
+    },
+    "hostGroups": [],
+    "hosts": [
+      "Diviak"
+    ],
+    "hostNotes": {
+      "Diviak": ""
+    },
+    "sample": "Koža",
+    "stage": "Dospelý jedinec",
+    "group": "Insecta",
+    "methods": [],
+    "micrometry": {
+      "lengthMin": 2800,
+      "lengthMax": 4800,
+      "widthMin": 1400,
+      "widthMax": 2100,
+      "unit": "µm"
+    },
+    "morphology": {
+      "shape": "Nepravidelný",
+      "colour": "Bezfarebný",
+      "shell": "Bez schránky"
+    },
+    "diagnosticSigns": [
+      "Telo a sfarbenie: Dorzoventrálne sploštené, bezkrídle telo svetlejšieho sfarbenia (bledožlté až svetlosivé) v porovnaní s tmavšou _H. suis_. Celková stavba tela pôsobí jemnejšie a menej robustne.",
+      "Hlava: Dlhá, štíhla a kužeľovito pretiahnutá dopredu (**výrazne užšia ako hruď**). Oči chýbajú, prítomné sú tupé očné (okulárne) výbežky za 5-článkovými tykadlami. Bodavo-cicavé ústne ústroje sú v pokoji vtiahnuté do hlavy.",
+      "Hruď (Thorax): Menej masívna a o niečo užšia ako u _H. suis_; sternálna platnička na brušnej strane hrude je slabšie sklerotizovaná a svetlejšia.",
+      "Končatiny: 3 páry rovnako silných končatín, ktoré sú však relatívne kratšie a slabšie než u H. suis. Každá končatina je zakončená jedným silným zahnutým pazúrikom, ktorý sa priklápa k výbežku holene (tibial thumb) na uchopenie hrubej diviačej štetiny.",
+      "Zadoček (Abdomen): Oválny, chrbtová strana zadočka je výrazne membranózna (blanitá). Bočné sklerotizované platničky (paratergity) na okrajoch zadočka sú menšie, užšie, menej vyvinuté a svetlejšie hnedé (nie masívne a takmer čierne ako u _H. suis_).",
+      "Pohlavný dimorfizmus: Samica je väčšia, s vykrojeným zadným koncom zadočka a párom gonopodov. Samec je menší, so zaobleným koncom zadočka a vnútorným sklerotizovaným kopulačným orgánom (aedeagus), ktorý je o niečo jemnejší a užší než u _H. suis_."
+    ],
+    "differentialDiagnosis": [
+      "_Haematopinus apri_:  Hlavný diferenciálny druh (dlho boli považované za jeden druh). _H. suis_ je výrazne väčšia a mohutnejšia (samica 4,5 – 6 mm, samec 3,5 – 4,5 mm), má tmavšie telo, veľké, takmer čierne a silne sklerotizované paratergity na bokoch zadočka a mohutnejšie, tmavo pigmentované končatiny. H. apri je menšia (do 4,8 mm), celkovo bledšia a jej paratergity sú malé a slabo sklerotizované."
+    ],
+    "lifeCycle": "Ide o permanentného ektoparazita s neúplnou premenou (hemimetabolia), ktorého celý životný cyklus prebieha priamo na tele diviaka a trvá približne 3,5 až 4,5 týždňa. Oplodnená samica prilepuje vajíčka (hnidy, biele až žltkasté s operkulom, veľké cca 1 mm) cementovým sekrétom na spodnú časť štetín (najmä v hustej zimnej podsade na krku a za ušami). Po 12 – 16 dňoch sa z vajíčka liahne prvá nymfa, ktorá okamžite cicia krv a po troch zvliekaniach (3 nymfálne instary) dospieva v samca alebo samicu. Mimo hostiteľa hynú dospelé jedince do 2 – 3 dní; k prenosu v prírode dochádza priamym kontaktom v čriedach diviakov (najmä v zimných ležoviskách) alebo prenosom z diviačice na prasiatka v brlohu.",
+    "pathology": "Parazit vyvoláva pedikulózu (hematopinózu) diviakov. Opakovaným nabodávaním kože a cicaním krvi spôsobuje lokálne podráždenie, zápal a intenzívne svrbenie (pruritus), čo núti diviaky k častému otieraniu sa o stromy (tzv. „otieradlá“) a váľaniu v bahne (bahnískach). Na koži vzniká zhrubnutie (hyperkeratóza), chrasty, odreniny a lokálne vypadávanie srsti. U dospelých diviakov v dobrej kondícii prebieha invázia zvyčajne subklinicky, avšak u mladých diviačat v zimnom období alebo v preľudnených zverniciach môže masívna invázia viesť k anémii, celkovému oslabeniu a zníženiu odolnosti voči ďalším parazitárnym a infekčným ochoreniam.",
+    "zoonosis": false,
+    "images": [],
+    "references": [],
+    "notes": "Rovnako ako _H. suis_, aj _H. apri_ je v prírode sledovaná ako potenciálny mechanický alebo biologický vektor patogénov kolujúcich v populácii diviačej zveri, vrátane baktérií _Mycoplasma suis, Anaplasma_ spp., _Rickettsia_ spp., vírusu kiahní ošípaných a pri priamom kontakte s krvou aj vírusu afrického moru ošípaných (AMO) a klasického moru ošípaných (KMO)."
+  },
+  {
+    "id": "haematopinus_asini_adult",
     "latinName": "Haematopinus asini",
     "synonyms": [],
-    "slovakName": "",
+    "slovakName": "Voš konská",
     "taxonomy": {
       "kingdom": "Animalia",
       "phylum": "Arthropoda",
@@ -13132,15 +13194,18 @@
     "hosts": [
       "Zebra"
     ],
-    "hostNotes": {},
+    "hostNotes": {
+      "Zebra": ""
+    },
     "sample": "Koža",
     "stage": "Dospelý jedinec",
     "group": "Insecta",
+    "methods": [],
     "micrometry": {
       "lengthMin": 2000,
-      "lengthMax": 4000,
-      "widthMin": 2000,
-      "widthMax": 4000,
+      "lengthMax": 3500,
+      "widthMin": 100,
+      "widthMax": 1500,
       "unit": "µm"
     },
     "morphology": {
@@ -13149,24 +13214,28 @@
       "shell": "Bez schránky"
     },
     "diagnosticSigns": [
-      "Cicavá voš (Anoplura) s úzkou hlavou a bodavo-sacím ústnym ústrojenstvom."
+      "Telo a sfarbenie: Dorzoventrálne sploštené, bezkrídle telo žltohnedej až sivohnedej farby (po nasatí krvi tmavočervené až hnedočierne).",
+      "Hlava: Výrazne užšia ako hruď (thorax), dlhá a pretiahnutá dopredu (charakteristický znak pre H. asini, na rozdiel od vší hovädzieho dobytka). Oči chýbajú (slepom očnom výbežku – okulárnom bode – chýba šošovka). Tykadlá (antennae) sú 5-článkové. Ústne ústroje sú bodavo-cicavé, v pokoji vtiahnuté dovnútra hlavy.",
+      "Hruď (Thorax): Široká, mohutná, jednotlivé články sú zrastené. Sternalná platnička na brušnej strane hrude je dobre vyvinutá, nepravidelne štvoruholníkového až lichobežníkového tvaru.",
+      "Končatiny: 3 páry rovnako silných, masívnych kráčavých/prichytávacích končatín. Každá končatina končí jedným veľkým, silným, polmesiacovito zahnutým pazúrikom, ktorý sa priklápa k výbežku holene (tibial thumb) a vytvára klieštik prispôsobený na objatie hrubého konského vlasu.",
+      "Zadoček (Abdomen): Oválny, po okrajoch s výraznými tmavými sklerotizovanými bočnými platničkami (paratergitmi), ktoré nesú dýchacie otvory (stigmy).",
+      "Pohlavný dimorfizmus: Samica je väčšia, zadný koniec zadočka má vykrojený (dvojlaločný) s párom gonopodov na kladenie hníd. Samec je menší, zadný koniec zadočka má zaoblený a v posledných článkoch presvitá tmavý sklerotizovaný kopulačný orgán (aedeagus)."
     ],
     "differentialDiagnosis": [
-      "Od podobných lariev príbuzných taxónov podľa veľkosti",
-      "pomeru dĺžky k šírke",
-      "stavby predného a zadného konca a charakteru pažeráka; v rámci rodu Haematopinus môže byť potrebná molekulová identifikácia."
+      "_Werneckiella equi_ (syn. _Bovicola equi, Damalinia equi_): Ide o najčastejšieho konkurenta v srsti koní (podrad Ischnocera – švoly). _W. equi_ je menšia (dĺžka 1,5 – 2 mm), má svetlejšiu červenohnedú farbu a **hlava je široká, zaoblená, širšia ako hruď**, so žuvacími hryzadlami na brušnej strane. _H. asini_ je väčšia (do 3,5 mm) a má hlavu výrazne užšiu ako hruď a špicatú."
     ],
-    "lifeCycle": "",
-    "pathology": "",
+    "lifeCycle": "Ide o permanentného ektoparazita s neúplnou premenou (hemimetabolia), ktorého celý cyklus prebieha priamo na hostiteľovi a trvá približne 3 až 4 týždne. Oplodnená samica lepí vajíčka (hnidy, veľké cca 1 mm, žltkastobiele s viečkom – operkulom) pevným cementovým sekrétom na bázu chlpov (najmä v hrive, na chvoste a sponkách), pričom denne nakladie 1 – 5 vajíčok (celkovo 50 – 100). O 10 – 14 dní sa z hnidy liahne prvé nymfálne štádium, ktoré sa okamžite živí krvou hostiteľa a po troch zvliekaniach (3 nymfálne instary) dospieva v pohlavne zrelého samca alebo samicu. Mimo hostiteľa (v stajni, na kefách, dekách) prežívajú dospelé vši len 2 až 4 dni, prenos preto prebieha takmer výlučne priamym kontaktom medzi zvieratami alebo kontaminovaným čistením a postrojmi.",
+    "pathology": "Parazit sa živí opakovane počas dňa cicaním krvi, pričom sliny vyvolávajú silné lokálne dráždenie a hypersenzitívnu reakciu kože (pedikulóza / hematopinóza). Hlavným klinickým príznakom je intenzívny pruritus (svrbenie), nepokoj, vykusovanie a odieranie postihnutých miest (hriva, koreň chvosta, krk, hlava, sponky) o steny boxov a ohrady. Na koži vzniká alopécia (vypadávanie srsti), hyperkeratóza, chrasty, exkoriácie a sekundárne bakteriálne dermatitídy; srsť je matná, zlepená a zapáchajúca. Pri masívnej invázii u žriebät, starých alebo oslabených koní dochádza k mikrocytárnej hypochrómnej anémii, chradnutiu, poklesu výkonnosti a zníženiu imunity.",
     "zoonosis": false,
-    "notes": "Najmä v zime",
-    "id": "haematopinus_asini_adult",
-    "images": []
+    "images": [],
+    "references": [],
+    "notes": "Hoci _Haematopinus asini_ nie je považovaný za hlavného biologického vektora na Slovensku, experimentálne aj v terénnych štúdiách bol u neho dokázaný mechanický alebo biologický prenos vírusu infekčnej anémie koní (EIAV) a niektorých baktérií (napr. Anaplasma spp., Rickettsia spp.), prípadne mechanický prenos spór dermatofytov (_Trichophyton_ spp.).\nSezónna dynamika: Výskyt tohto parazita má výrazný sezónny charakter s vrcholom **v zimných a skorých jarných mesiacoch**. Dôvodom je hustá zimná srsť koní (vytvárajúca ideálnu mikroklímu), tesnejšie ustajnenie v stajniach a nižšia odolnosť hostiteľa; na jar pri pĺznutí a vystavení slnečnému žiareniu populácia vší prudko klesá."
   },
   {
+    "id": "haematopinus_eurysternus_adult",
     "latinName": "Haematopinus eurysternus",
     "synonyms": [],
-    "slovakName": "",
+    "slovakName": "Voš dobytčia",
     "taxonomy": {
       "kingdom": "Animalia",
       "phylum": "Arthropoda",
@@ -13178,19 +13247,24 @@
     },
     "hostGroups": [],
     "hosts": [
+      "Byvol",
       "Hovädzí dobytok",
-      "Zubor",
-      "Byvol"
+      "Zubor"
     ],
-    "hostNotes": {},
+    "hostNotes": {
+      "Hovädzí dobytok": "",
+      "Zubor": "",
+      "Byvol": ""
+    },
     "sample": "Koža",
     "stage": "Dospelý jedinec",
     "group": "Insecta",
+    "methods": [],
     "micrometry": {
-      "lengthMin": 2000,
-      "lengthMax": 4500,
-      "widthMin": 1000,
-      "widthMax": 1800,
+      "lengthMin": 2500,
+      "lengthMax": 4800,
+      "widthMin": 1500,
+      "widthMax": 2200,
       "unit": "µm"
     },
     "morphology": {
@@ -13199,20 +13273,77 @@
       "shell": "Chitínový exoskelet"
     },
     "diagnosticSigns": [
-      "Cicavá voš s úzkou hlavou a bodavo-sacím ústnym ústrojenstvom",
-      "väčšia hlava než pri iných rodoch cicavých vší."
+      "Telo a sfarbenie: Mohutné, dorzoventrálne sploštené, bezkrídle telo žltohnedej, gaštanovej až tmavosivej farby (najväčšia voš parazitujúca na hovädzom dobytku).",
+      "Hlava: Kratšia a širšia v porovnaní s H. asini alebo H. suis, no stále **užšia ako široká hruď**. Za tykadlami sú výrazné tupé očné (okulárne) výbežky, ktoré však nenesú funkčné oči. Tykadlá sú 5-článkové. Ústne ústroje sú bodavo-cicavé (vtiahnuté v pokoji).",
+      "Hruď (Thorax): Veľmi široká a mohutná (odtiaľ názov eurysternus – širokohrudý). Sternalná platnička na brušnej strane hrude je takmer štvorcového tvaru, na prednom okraji s tromi tupými výbežkami (stredný je najvýraznejší).",
+      "Končatiny: 3 páry **rovnako silných, masívnych končatín**; každá končí jedným **veľkým, silne zahnutým pazúrikom**, ktorý tvorí s výbežkom holene (tibial thumb) silný klieštik prispôsobený na uchopenie hrubého chlpu dobytka.",
+      "Zadoček (Abdomen): Široko oválny, po bokoch **s tmavými, silne sklerotizovanými platničkami (paratergitmi)** na článkoch II až VIII, na ktorých sú zreteľné dýchacie otvory (stigmy). Na brušnej aj chrbtovej strane zadočka sú uprostred článkov rady malých sklerotizovaných platničiek.",
+      "Pohlavný dimorfizmus: Samica je výrazne väčšia, zadoček má na konci vykrojený s párom gonopodov; v poslednom brušnom článku sa nachádza charakteristická genitálna platnička v tvare obráteného písmena „U“ alebo podkovy. Samec je menší, so zaobleným koncom zadočka a presvitajúcim kopulačným orgánom (aedeagus)."
     ],
     "differentialDiagnosis": [
-      "Od podobných lariev príbuzných taxónov podľa veľkosti",
-      "pomeru dĺžky k šírke",
-      "stavby predného a zadného konca a charakteru pažeráka; v rámci rodu Haematopinus môže byť potrebná molekulová identifikácia."
+      "_Linognathus vituli_: Patrí tiež medzi bodavo-cicavé vši (Anoplura), ale je menšia a výrazne štíhlejšia (dĺžka 2 – 2,5 mm), má dlhú, úzku, vpredu zašpicatenú hlavu, chýbajú jej bočné sklerotizované platničky (paratergity) na zadočku a prvý pár končatín je výrazne menší a slabší ako druhý a tretí pár. _H. eurysternus_ má všetky 3 páry nôh rovnako mohutné, výrazné tmavé paratergity a široké telo.",
+      "_Solenopotes capillatus_: Najmenšia cicavá voš dobytka (dĺžka len 1,2 – 1,7 mm), sfarbená do modrosiva, s krátkou hlavou a zadočkom bez paratergitov (dýchacie otvory – stigmy – výrazne vyčnievajú na malých kužeľovitých hrbolčekoch nad okraj zadočka).",
+      "_Bovicola bovis_ (syn. _Damalinia bovis_): Patrí medzi švoly (Ischnocera – žuvacie ústne ústroje). Je malý (dĺžka 1,5 – 2 mm), červenohnedý s priečnymi tmavými pruhmi na zadočku a má širokú, tupo zaoblenú hlavu, ktorá je širšia ako hruď. H. eurysternus má hlavu užšiu ako hruď a je takmer dvojnásobne väčší."
     ],
-    "lifeCycle": "",
-    "pathology": "",
+    "lifeCycle": "Ide o permanentného ektoparazita s neúplnou premenou (hemimetabolia), ktorého celý životný cyklus prebieha na hostiteľovi a trvá približne 3 až 4 týždne (v priemere 28 dní). Oplodnená samica prilepuje vajíčka (hnidy, veľké cca 1 mm, biele až žltkasté, nepriesvitné s operkulom) pevným cementovým tmelom na bázu chlpov, pričom kladie 1 – 4 vajíčka denne (celkovo 30 – 50). Po 9 až 19 dňoch (v závislosti od teploty kože) sa liahne prvá nymfa, ktorá ihneď cicia krv a po troch zvliekaniach (3 nymfálne instary) dospieva. Mimo hostiteľa hynú dospelé jedince spravidla do 2 až 3 dní; prenos v stáde prebieha priamym kontaktom zvierat (najmä v zime v stajniach) alebo nepriamo cez kontaminované česadlá a ohrady.",
+    "pathology": "Parazit spôsobuje pedikulózu (hematopinózu) hovädzieho dobytka, pričom zo všetkých vší dobytka je H. eurysternus považovaný za najpatogénnejšieho v dôsledku veľkého množstva odobratej krvi. Sliny pri cicaní silne dráždia kožu, čo vyvoláva intenzívny pruritus (svrbenie), nepokoj, olizovanie a neustále otieranie sa zvierat o konštrukcie maštale. Dochádza k vypadávaniu srsti (alopécia), vzniku chrastavitých lézií, exkoriácií, hyperkeratózy a sekundárnych bakteriálnych infekcií kože (najmä na krku, pleciach a hlave). Pri ťažkých chronických inváziách (najmä u teliat, mladého dobytka a gravidných kráv v zime) dochádza k výraznému poklesu prírastkov hmotnosti, zníženiu dojivosti a k rozvoju ťažkej mikrocytárnej hypochrómnej anémie (pokles hematokritu pod 15 %), ktorá môže u oslabených teliat končiť až úhynom.",
     "zoonosis": false,
-    "notes": "Dospelé",
-    "id": "haematopinus_eurysternus_adult",
-    "images": []
+    "images": [],
+    "references": [],
+    "notes": "_Haematopinus eurysternus_ je schopný mechanicky prenášať pôvodcu anaplazmózy (_Anaplasma marginale_) a vírusy (napr. vírus bovinnej vírusovej hnačky – BVDV, alebo kožné formy papillomavírusov). Boli v ňom izolované aj baktérie _Rickettsia_ spp. a _Bartonella_ spp."
+  },
+  {
+    "id": "haematopinus_suis_adult",
+    "latinName": "Haematopinus suis",
+    "synonyms": [],
+    "slovakName": "Voš prasacia",
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta",
+      "order": "Psocodea",
+      "family": "Haematopinidae",
+      "genus": "Haematopinus",
+      "species": "Haematopinus suis"
+    },
+    "hostGroups": [
+      "Ošípané a diviaky"
+    ],
+    "hosts": [],
+    "hostNotes": {},
+    "sample": "Koža",
+    "stage": "Dospelý jedinec",
+    "group": "Insecta",
+    "methods": [],
+    "micrometry": {
+      "lengthMin": 3500,
+      "lengthMax": 6000,
+      "widthMin": 1800,
+      "widthMax": 2500,
+      "unit": "µm"
+    },
+    "morphology": {
+      "shape": "Nepravidelný",
+      "colour": "Bezfarebný",
+      "shell": "Bez schránky"
+    },
+    "diagnosticSigns": [
+      "Telo a sfarbenie: Veľmi veľké (najväčšia voš hospodárskych zvierat), dorzoventrálne sploštené, bezkrídle telo sivožltej až hnedosivej farby s výraznými tmavohnedými až čiernymi sklerotizovanými štruktúrami.",
+      "Hlava: **Extrémne dlhá, štíhla a kužeľovito pretiahnutá dopredu, výrazne užšia ako široká hruď**. Za 5-článkovými tykadlami sú zreteľné tupé očné (okulárne) výbežky (bez funkčných očí). Bodavo-cicavé ústne ústroje sú dlhé, v pokoji zatiahnuté hlboko do hlavy.",
+      "Hruď (Thorax): Široká, mohutná, lichobežníková. Sternalná platnička na brušnej strane hrude je tmavá, oválneho až obdĺžnikového tvaru s miernym vykrojením na zadnom okraji.",
+      "Končatiny: 3 páry rovnako silných, dlhých a masívnych končatín, ktoré sú tmavo pigmentované (najmä na kĺboch). Každá končatina je zakončená obrovským, silne zakriveným pazúrikom, ktorý sa priklápa k výraznému výbežku holene (tibial thumb) a vytvára silný klieštik prispôsobený na uchopenie hrubých štetín ošípanej.",
+      "Zadoček (Abdomen): Široký, vajcovitý, s výrazne laločnatými okrajmi jednotlivých článkov. Po stranách zadočka sa nachádzajú veľmi tmavé, takmer čierne sklerotizované bočné platničky (paratergity), ktoré nesú zreteľné dýchacie otvory (stigmy).",
+      "Pohlavný dimorfizmus: Samica je výrazne väčšia (až 6 mm), zadný okraj zadočka má vykrojený s párom gonopodov. Samec je menší (do 4,5 mm), zadoček má na konci zaoblený a v jeho zadnej časti zreteľne presvitá tmavý kopulačný orgán (aedeagus)."
+    ],
+    "differentialDiagnosis": [
+      "_Haematopinus apri_:  Hlavný diferenciálny druh (dlho boli považované za jeden druh). _H. suis_ je výrazne väčšia a mohutnejšia (samica 4,5 – 6 mm, samec 3,5 – 4,5 mm), má tmavšie telo, veľké, takmer čierne a silne sklerotizované paratergity na bokoch zadočka a mohutnejšie, tmavo pigmentované končatiny. H. apri je menšia (do 4,8 mm), celkovo bledšia a jej paratergity sú malé a slabo sklerotizované."
+    ],
+    "lifeCycle": "Ide o permanentného ektoparazita s neúplnou premenou (hemimetabolia), ktorého celý životný cyklus prebieha na tele ošípanej a trvá 23 až 32 dní (v priemere 4 týždne). Oplodnená samica lepí vajíčka (hnidy, veľké 1 – 1,5 mm, perleťovo biele až žltkasté, podlhovasté s viečkom) pevným cementovým sekrétom na spodnú časť štetín (najmä na krku, za ušami a na bokoch), pričom nakladie 3 – 6 vajíčok denne (celkovo 50 – 90). Po 12 – 14 dňoch sa liahne prvá nymfa, ktorá ihneď cicia krv (uprednostňuje jemnú kožu v ušniciach) a po troch zvliekaniach (3 nymfálne instary v priebehu 10 – 14 dní) dospieva v pohlavne zrelého jedinca. Mimo hostiteľa prežívajú dospelé vši v podstielke 2 až 3 dni; prenos prebieha priamym kontaktom medzi zvieratami (napr. z prasnice na ciciaky už v prvých dňoch života).",
+    "pathology": "Parazit spôsobuje pedikulózu (hematopinózu) ošípaných. V dôsledku svojej veľkosti a častého bodania spôsobuje H. suis výrazné mechanické poškodenie kože a silné dráždenie slinami. Dominantným príznakom je intenzívny pruritus (svrbenie) – zvieratá sú nepokojné, neustále sa škrabú a otierajú o steny kotercev a kŕmidlá. Koža je začervenaná, zhrubnutá (hyperkeratóza), pokrytá chrastami, exkoriáciami a drobnými krvácajúcimi rankami po bodnutí, ktoré sa často sekundárne infikujú baktériami (pyodermie). U ciciakov a odstavčiat vedie masívna invázia k anémii, zníženému príjmu krmiva, zaostávaniu v raste (pokles denných prírastkov o 10 – 15 %) a zhoršeniu konverzie krmiva; poškodená koža znižuje aj jej technologickú hodnotu na bitúnku.",
+    "zoonosis": false,
+    "images": [],
+    "references": [],
+    "notes": "_Haematopinus suis_ je potvrdeným biologickým aj mechanickým vektorom viacerých závažných patogénov ošípaných. Prenáša baktériu _Mycoplasma suis_ (pôvodca infekčnej anémie ošípaných – eperytrozoonózy), vírus klasického moru ošípaných (CSFV), vírus afrického moru ošípaných (ASFV) (mechanický prenos pri cicaní), vírus kiahní ošípaných (Suipoxvirus) a baktériu _Erysipelothrix rhusiopathiae_ (pôvodca červienky).\nHoci sú ošípané takmer bez srsti, H. suis vykazuje výrazný sezónny vrchol v jesenných a zimných mesiacoch, keď sa zvieratá v chlievoch a ležoviskách tesne zhlukujú k sebe kvôli udržiavaniu telesného tepla, čo maximalizuje prenos vší z jedinca na jedinca."
   },
   {
     "latinName": "Hammondia hammondi",
