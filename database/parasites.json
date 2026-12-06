@@ -5888,6 +5888,63 @@
     "images": []
   },
   {
+    "id": "draschia_megastoma_egg",
+    "latinName": "Draschia megastoma",
+    "synonyms": [],
+    "slovakName": "",
+    "taxonomy": {
+      "kingdom": "Animalia",
+      "phylum": "Nematoda",
+      "class": "Chromadorea",
+      "order": "Spirurida",
+      "family": "Habronematidae",
+      "genus": "Draschia",
+      "species": "Draschia megastoma"
+    },
+    "hostGroups": [
+      "Koňovité"
+    ],
+    "hosts": [
+      "Zebra"
+    ],
+    "sample": "Trus",
+    "stage": "Vajíčko",
+    "group": "Nematoda",
+    "methods": [],
+    "micrometry": {
+      "lengthMin": 35,
+      "lengthMax": 55,
+      "widthMin": 10,
+      "widthMax": 16,
+      "unit": "µm"
+    },
+    "morphology": {
+      "shape": "Eliptický",
+      "colour": "Bezfarebný",
+      "shell": "Tenká až stredne hrubá"
+    },
+    "diagnosticSigns": [
+      "Veľkosť: priemerne 40 – 50 × 10 – 16 μm (vajíčko); ak je larva vyliahnutá (čo je v praxi pravidlom), voľná L1 meria približne 100 – 130 μm na dĺžku a 5 – 7 μm na šírku.",
+      "Tvar: Valcovitý až podlhovasto elipsoidný, veľmi úzky (pomer dĺžky a šírky je približne 3,5 – 4 : 1).",
+      "Obal vajíčka je hladký, bezfarebný, bez pórov, zátok či zhrubnutí. Je natoľko krehký, že pri manipulácii so vzorkou alebo pôsobením črevných štiav takmer vždy praská.",
+      "Vnútro: Obsahuje plne vyvinutú, esovito alebo špirálovito stočenú larvu L1. Vyliahnutá larva L1 má tupo zaoblený hlavový koniec a na chvostovom konci sa nachádza charakteristický terminálny hrbolček pokrytý drobnými tŕňmi.",
+      "Špecifikom rodu Draschia (na rozdiel od väčšiny druhov rodu Habronema) je, že vajíčka sa liahnu takmer výlučne už v tele samice alebo bezprostredne po nakladení do žalúdočného hlienu. Diagnostickým štádiom v truse je preto voľná larva prvého štádia (L1) a len celkom výnimočne intaktné larvované vajíčko."
+    ],
+    "differentialDiagnosis": [
+      "_Habronema_ sp.: Vajíčka rodu Habronema sú o niečo dlhšie (najmä _H. muscae_, ktorá dosahuje 40 – 80 × 10 – 20 μm) a majú skôr pretiahnutý elipsoidný než striktne valcovitý tvar. Hlavným rozlišovacím znakom v praxi je pomer intaktných vajíčok k voľným L1: pri Habronema sp. sa v truse nachádzajú vajíčka s obalom oveľa častejšie, kým pri _D. megastoma_ dominujú voľné L1. Mikroskopické odlíšenie voľných L1 oboch rodov je v rutinnej praxi takmer nemožné (vyžaduje PCR).",
+      "_Strongyloides westeri_: Vajíčka _S. westeri_ sú síce tiež tenkostenné a larvované, ale sú výrazne kratšie a širšie (oválne, rozmery cca 40 – 55 × 30 – 40 μm). Nemajú podlhovastý valcovitý tvar ako Habronema. Vyskytujú sa primárne u žriebät.",
+      "_Oxyuris equi_: Vajíčka mrle konskej sú oveľa väčšie (85 – 95 × 40 – 45 μm), majú hrubú dvojvrstvovú stenu, sú z jednej strany sploštené a na jednom póle majú zreteľné viečko (operkulum). V čerstvom truse navyše bývajú vzácne (samica ich lepí do perianálnej oblasti).",
+      "_Dictyocaulus arnfieldi_ (pľúcny červ koňovitých): \tVajíčka sú taktiež tenkostenné a obsahujú larvu L1, no sú väčšie a širšie (80 – 100 × 50 – 60 μm) a majú klasický široko oválny tvar. V truse bývajú len výnimočne.",
+      "Vajíčka a larvy čeľade Strongylidae (veľké a malé strongylidy): Vajíčka strongylidov sú väčšie (70 – 90 × 40 – 50 μm), pravidelne oválne a v čerstvom truse obsahujú morulu (blastoméry), nie sformovanú larvu. Pri staršom truse, kde sa už vyliahli L1 strongylidov, sa od lariev Habronema odlišujú veľkosťou (L1 strongylidov merajú 400 – 500 μm a majú dlhý bičíkovitý chvost, zatiaľ čo L1 Habronema merajú len okolo 100 – 130 μm a majú krátky chvost s tŕňovitým zakončením)."
+    ],
+    "lifeCycle": "Vývinový cyklus _Draschia megastoma_ je nepriamy (biohelmint) s povinnou účasťou medzihostiteľa, ktorým je mucha domáca (Musca domestica). Dospelé samice žijúce v submukóznych uzloch žalúdka koňovitých uvoľňujú cez centrálny otvor uzla larvované vajíčka a už vyliahnuté larvy L1, ktoré odchádzajú s trusom do vonkajšieho prostredia. Tu ich spolu s organickým detritom požierajú larvy (červy) múch vyvíjajúce sa v truse, pričom v tele vyvíjajúcej sa mušej kukly sa larva hlístovca dvakrát zvlieka a približne za 1 – 2 týždne dosahuje infekčné štádium L3, ktoré migruje do sosáka dospelej muchy. K prenosu na koňa dochádza počas cicania muchy v okolí pyskov a nozdier, kedy L3 aktívne opúšťajú sosák, sú prehltnuté a v stene žalúdka za približne 2 mesiace dospievajú; ak však mucha sadne na kožnú ranu alebo očnú spojovku, L3 prenikajú do tkanív, kde zastavujú svoj vývin (slepá ulička) a vyvolávajú lokálnu patológiu.",
+    "pathology": "Na rozdiel od druhov rodu Habronema (ktoré zostávajú na povrchu sliznice) je _Draschia megastoma_ najpatogénnejším žalúdočným spiruridom koňovitých, pretože dospelce prenikajú hlboko do steny žalúdka. Najčastejšie v oblasti margo plicatus a fundu vyvolávajú tvorbu veľkých, pevných, fibróznych granulomatóznych uzlov (nádorovitých útvarov) dosahujúcich priemer 2 až 10 cm, ktoré majú na vrchole jeden alebo viac malých otvorov komunikujúcich s lúmenom žalúdka a sú vyplnené nekrotickou, syrovitou masou s množstvom klbiek dospelých červov. Tieto uzly spôsobujú chronickú hypertrofickú a granulomatóznu gastritídu, pri lokalizácii v blízkosti pyloru môžu mechanicky brániť vyprázdňovaniu žalúdka (vyvolávajú rekurentné koliky a chudnutie) a v zriedkavých prípadoch vedú k hlbokej ulcerácii, perforácii steny žalúdka, vzniku abscesov v slezine alebo fatálnej difúznej peritonitíde. Pri aberantnej depozícii lariev L3 do kožných poranení alebo spojovky spôsobujú rovnakú ťažkú granulomatóznu a eozinofilnú reakciu („letné rany“) ako rod Habronema.",
+    "zoonosis": false,
+    "images": [],
+    "references": [],
+    "notes": "Koprologická diagnostika má extrémne nízku senzitivitu (často pod 10 %), pretože vajíčka sú malé, krehké a rýchlo sa rozpadávajú.\nVeľké fibrózne uzly v žalúdku vyvolané D. megastoma sa pri gastroskopickom alebo pitevnom vyšetrení často mylne považujú za skvamocelulárny karcinóm žalúdka alebo leiomyóm; definitívne odlíšenie prinesie až rozrezanie uzla, z ktorého po stlačení vyteká žltkastý hnisavý detrit obsahujúci tenké biele červy dlhé 7 – 13 mm."
+  },
+  {
     "latinName": "Drepanidotaenia lanceolata",
     "synonyms": [
       "Hymenolepis lanceolata",
@@ -12942,6 +12999,7 @@
     "notes": "Prvé generácie potomkov vznikajú u Gyrodactylus sp. nepohlavne (partenogeneticky/klonálne) bez nutnosti kopulácie, čo znamená, že jediný zavlečený parazit dokáže v akváriu alebo rybníku za pár týždňov vyprodukovať tisíce geneticky identických potomkov."
   },
   {
+    "id": "habronema_sp_egg",
     "latinName": "Habronema sp.",
     "synonyms": [],
     "slovakName": "",
@@ -12960,15 +13018,18 @@
     "hosts": [
       "Zebra"
     ],
-    "hostNotes": {},
+    "hostNotes": {
+      "Zebra": ""
+    },
     "sample": "Trus",
     "stage": "Vajíčko",
     "group": "Nematoda",
+    "methods": [],
     "micrometry": {
-      "lengthMin": 40,
-      "lengthMax": 55,
-      "widthMin": 8,
-      "widthMax": 16,
+      "lengthMin": 30,
+      "lengthMax": 80,
+      "widthMin": 10,
+      "widthMax": 20,
       "unit": "µm"
     },
     "morphology": {
@@ -12977,21 +13038,24 @@
       "shell": "Tenká až stredne hrubá"
     },
     "diagnosticSigns": [
-      "Veľmi malé",
-      "tenkostenné",
-      "valcovité až oválne",
-      "embryonované vajíčko (obsahuje vyvinutú larvu)"
+      "Veľkosť: priemerne 45 – 50 × 11 – 15 μm (veľmi malé, ľahko prehliadnuteľné pri malom zväčšení; nutné použiť objektív 40×).",
+      "Tvar: Výrazne pretiahnutý, elipsoidný až takmer cylindrický (valcovitý), často mierne asymetrický alebo esovito prehnutý podľa polohy embrya.",
+      "Obal je tvorený jedinou, mimoriadne tenkou, hladkou a bezfarebnou blanou. Chýba hrubá proteínová vrstva či zátky na póloch. Obal je natoľko jemný, že pri osmotickom tlaku flotačného média kolabuje.",
+      "Vnútro: Vajíčko je embryonované (larvované) – vnútri sa nachádza plne sformovaná, pohyblivá alebo stočená larva L1. Ak je vajíčko prasknuté, v zornom poli sa nachádzajú voľné larvy L1 (dĺžka cca 100 – 130 μm), ktoré majú na chvostovom konci charakteristický hrbolček s drobnými tŕňmi."
     ],
     "differentialDiagnosis": [
-      "Odlíšiť od Draschia megastoma (spôsobuje 'letné vredy'/habronemózu kože koní) - vajíčka/larvy sa vylučujú prevažne v slinách a truse",
-      "prenos muchami."
+      "_Draschia megastoma_: Vajíčka majú takmer identické rozmery (cca 40 – 50 × 10 – 16 μm), sú však o niečo viac cylindrické (valcovité) než u rodu Habronema. Draschia je v praxi ovoviviparná až viviparná – jej vajíčka sa liahnu takmer výlučne už v maternici samice alebo v žalúdku, takže v truse sa nachádzajú takmer len voľné L1 (vajíčka sú raritou).",
+      "_Strongyloides westeri_: Vajíčka _S. westeri_ sú síce tiež tenkostenné a larvované, ale sú výrazne kratšie a širšie (oválne, rozmery cca 40 – 55 × 30 – 40 μm). Nemajú podlhovastý valcovitý tvar ako Habronema. Vyskytujú sa primárne u žriebät.",
+      "_Oxyuris equi_: Vajíčka mrle konskej sú oveľa väčšie (85 – 95 × 40 – 45 μm), majú hrubú dvojvrstvovú stenu, sú z jednej strany sploštené a na jednom póle majú zreteľné viečko (operkulum). V čerstvom truse navyše bývajú vzácne (samica ich lepí do perianálnej oblasti).",
+      "_Dictyocaulus arnfieldi_ (pľúcny červ koňovitých): \tVajíčka sú taktiež tenkostenné a obsahujú larvu L1, no sú väčšie a širšie (80 – 100 × 50 – 60 μm) a majú klasický široko oválny tvar. V truse bývajú len výnimočne.",
+      "Vajíčka a larvy čeľade Strongylidae (veľké a malé strongylidy): Vajíčka strongylidov sú väčšie (70 – 90 × 40 – 50 μm), pravidelne oválne a v čerstvom truse obsahujú morulu (blastoméry), nie sformovanú larvu. Pri staršom truse, kde sa už vyliahli L1 strongylidov, sa od lariev Habronema odlišujú veľkosťou (L1 strongylidov merajú 400 – 500 μm a majú dlhý bičíkovitý chvost, zatiaľ čo L1 Habronema merajú len okolo 100 – 130 μm a majú krátky chvost s tŕňovitým zakončením)."
     ],
-    "lifeCycle": "",
-    "pathology": "",
+    "lifeCycle": "Vývinový cyklus rodu Habronema je nepriamy (biohelmint) a úzko viazaný na medzihostiteľov z radu dvojkrídlovcov (Musca domestica, Stomoxys calcitrans). Dospelé hlístovce lokalizované v žalúdku definitívneho hostiteľa produkujú larvované vajíčka, ktoré sa spolu s už vyliahnutými larvami L1 dostávajú s trusom do vonkajšieho prostredia. Tu ich požierajú larvy (červy) múch vyvíjajúce sa v konskom hnoji. V tele mušej larvy sa larva parazita dvakrát zvlieka a počas metamorfózy kukly na dospelú muchu dosahuje infekčné štádium L3 (približne za 1 – 2 týždne v závislosti od teploty), pričom migruje do sosáka (ústneho ústrojenstva) dospelého hmyzu. K infekcii koňovitých dochádza vtedy, keď napadnutá mucha saje sekréty v okolí pyskov a nozdier koňa, pričom larvy L3 aktívne opúšťajú sosák, sú prehltnuté a v žalúdku za 2 mesiace dospievajú; ak však mucha sadne na poranenú kožu alebo očnú spojovku, larvy L3 prenikajú do tkanív, kde sa ich vývin zastavuje (slepá ulička cyklu).",
+    "pathology": "Patogénne pôsobenie sa delí na **žalúdočnú (gastrickú)** a **kožnú/očnú (kutánnu/konjunktiválnu)** formu, pričom závažnosť závisí od lokalizácie a druhu parazita. Dospelé jedince H. muscae a H. majus ležia voľne na sliznici žalúdka alebo v hliene, kde pri masívnej invázii vyvolávajú chronickú katarálnu gastritídu s nadprodukciou hustého hlienu, zriedkavejšie žalúdočné vredy a mierne chudnutie. Naproti tomu príbuzná Draschia megastoma preniká hlboko do submukózy žalúdka (najmä v oblasti margo plicatus a fundu), kde vyvoláva tvorbu veľkých, pevných, fibróznych granulomatóznych uzlov (s priemerom až 5 – 10 cm) vyplnených nekrotickým detritom a parazitmi, ktoré môžu mechanicky brániť pasáži potravy alebo výnimočne spôsobiť perforáciu žalúdka a peritonitídu. Najvýznamnejšiu klinickú patológiu však spôsobujú aberantne deponované larvy L3 v kožných ranách a v očnom kútiku, kde vyvolávajú silnú lokálnu hypersenzitívnu reakciu sprevádzanú intenzívnym svrbením, tvorbou nehojacich sa, ľahko krvácajúcich granulómov (tzv. letné rany), eozinofilnou infiltráciou, nekrózou a kalcifikáciou lariev.",
     "zoonosis": false,
-    "notes": "Vnútri larva",
-    "id": "habronema_sp_egg",
-    "images": []
+    "images": [],
+    "references": [],
+    "notes": "Koprologická diagnostika žalúdočnej habronemózy má extrémne nízku senzitivitu (často pod 10 %), pretože vajíčka sú malé, krehké a vylučujú sa nepravidelne.\nDiferenciálna zámena v dermatológii: Kožná habronemóza („letné rany“) sa klinicky takmer na nerozoznanie podobá konskému sarkoidu (nádorové ochorenie kože), skvamocelulárnemu karcinómu (najmä na očných viečkach a penise) alebo pytióze (Pythium insidiosum). Typickým vodítkom pre habronemózu je sezónnosť (výskyt v teplých mesiacoch počas aktivity múch) a prítomnosť drobných žltkastých kalcifikovaných zrniečok (veľkosti zrnka ryže) v granulačnom tkanive."
   },
   {
     "latinName": "Haemaphysalis concinna",
